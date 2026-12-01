@@ -1,0 +1,110 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{comment}
+\usepackage{graphicx}    % images
+\usepackage{booktabs}    % nicer tables
+
+
+\title{My first document}
+\author{Turjo Sarkar Prince}
+\date{\today}
+
+
+
+\begin{document}
+\maketitle
+
+
+Hello, world! This is my \LaTeX{} document.
+\section{Introduction}
+\subsection{Background}
+
+This is \textbf{bold}, this is \textit{italic}, and this is \underline{underlined}.
+
+Lists:
+    \begin{itemize}
+        \item First bullet
+        \item Second bullet
+    \end{itemize}
+
+    \begin{enumerate}
+        \item First numbered item
+        \item Second numbered item
+    \end{enumerate}
+
+A blank line starts a new paragraph. A single line break in your source does not.
+
+Math:
+    The famous equation is $E = mc^2$
+
+    \begin{equation}
+        x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+    \end{equation}
+No number:
+    \begin{equation*}
+        x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+    \end{equation*}
+
+Subscript/superscript:
+    \begin{equation}
+        x^2, \quad x_i, \quad x_i^2
+    \end{equation}
+
+    \begin{align}
+        x^2 \\
+        x_i \\
+        x_i^2
+    \end{align} 
+
+
+Fractions:
+    $\frac{a}{b}$ \\
+Square root:
+    $\sqrt{x}, \sqrt[3]{x}$ \\ 
+Greek letters:
+    $\alpha + \beta = \gamma - \pi$ \\
+Sums:
+    \[
+    \sum_{i=1}^{n} i
+    \]
+
+    \[  
+    \int_0^\infty f(x)\,dx
+    \]
+
+    \begin{align*}
+        f(x) &= (x + 1)^2 \\
+             &= x^2 + 2x + 1 
+    \end{align*}
+
+    % \begin{comment}
+    %     \usepackage{amsmath}     % better math
+    %     \usepackage{graphicx}    % images
+    %     \usepackage{hyperref}    % clickable links
+    %     \usepackage{geometry}    % page margins
+    %     \usepackage{booktabs}    % nicer tables
+    % \end{comment}
+
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\linewidth]{photo.png}
+        \caption{A nice photo}
+        \label{fig:photo}
+    \end{figure}
+
+    \begin{table}[h]
+        \centering
+        \begin{tabular}{lcr}
+        \toprule
+        Left & Center & right \\
+        \midrule
+        1 & 2 & 3 \\
+        4 & 5 & 6 \\
+        \bottomrule
+        \end{tabular}
+        \caption{Caption}
+        \label{tab:placeholder}
+    \end{table}
+
+\end{document}
+

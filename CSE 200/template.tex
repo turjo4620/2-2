@@ -1,0 +1,92 @@
+\documentclass[12pt, a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}   % page margins
+\usepackage{amsmath, amssymb}       % math
+\usepackage{graphicx}               % images
+\usepackage{booktabs}               % nicer tables
+\usepackage{enumitem}               % list spacing
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue]{hyperref}
+
+% ---------- Title info ----------
+\title{Your Document Title}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A short summary of what this document is about.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% ---------- Content ----------
+\section{Introduction}
+This is a paragraph with \textbf{bold}, \textit{italic}, and inline math $E = mc^2$.
+You can link to \href{https://www.overleaf.com}{Overleaf} or cite sections like Section~\ref{sec:math}.
+
+\section{Mathematics}\label{sec:math}
+A numbered equation:
+\begin{equation}
+  x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+  \label{eq:quad}
+\end{equation}
+Refer to it as Equation~\ref{eq:quad}.
+
+Multi-line aligned equations:
+\begin{align}
+  f(x) &= (x+1)^2 \\
+       &= x^2 + 2x + 1
+\end{align}
+
+\section{Lists}
+\begin{itemize}
+  \item A bullet point
+  \item Another bullet point
+\end{itemize}
+
+\begin{enumerate}
+  \item First step
+  \item Second step
+\end{enumerate}
+
+\section{Tables and Figures}
+
+\begin{table}[h]
+  \centering
+  \begin{tabular}{lcr}
+    \toprule
+    Name & Score & Grade \\
+    \midrule
+    Alice & 92 & A \\
+    Bob   & 85 & B \\
+    \bottomrule
+  \end{tabular}
+  \caption{An example table.}
+  \label{tab:example}
+\end{table}
+
+% Uncomment once you have an image file named photo.png in the same folder:
+% \begin{figure}[h]
+%   \centering
+%   \includegraphics[width=0.6\textwidth]{photo.png}
+%   \caption{An example figure.}
+%   \label{fig:photo}
+% \end{figure}
+
+\section{Conclusion}
+Wrap up here.
+
+% ---------- Bibliography (simple, no BibTeX needed) ----------
+\begin{thebibliography}{9}
+\bibitem{knuth}
+  Donald E. Knuth, \textit{The \TeX book}, Addison-Wesley, 1984.
+\end{thebibliography}
+
+\end{document}
